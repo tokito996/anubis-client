@@ -36,6 +36,6 @@ for (int i = 1; i <= 5000; i++)
     window.Controls.Add(close);
 
     window.Show();
-    await Task.Delay(50);
+    await Task.Delay(100);
 }
 Application.Run();
